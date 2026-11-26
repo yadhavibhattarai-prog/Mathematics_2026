@@ -10,23 +10,54 @@ First construct two vectors lying in the plane, and then use the cross product. 
 
 ## Solution
 
-Two vectors in the plane are
+### 1. Construct two direction vectors in the plane
+
+Subtract the position vector of $A$ from $B$ and $C$:
 
 $$
 \overrightarrow{AB}=(-1,1,0),\qquad
 \overrightarrow{AC}=(-1,0,1).
 $$
 
-Their cross product is a normal vector:
+These vectors lie in the plane.
+
+### 2. Find a normal vector
+
+Take their cross product:
 
 $$
-\overrightarrow{AB}\times\overrightarrow{AC}=(1,1,1).
+\begin{aligned}
+\overrightarrow{AB}\times\overrightarrow{AC}
+&=
+\begin{vmatrix}
+\mathbf i&\mathbf j&\mathbf k\\
+-1&1&0\\
+-1&0&1
+\end{vmatrix}\\
+&=(1,1,1).
+\end{aligned}
 $$
 
-The plane through $A$ with this normal is
+The cross product is perpendicular to both directions in the plane.
+
+### 3. Write the plane equation
+
+Using normal $(1,1,1)$ and point $A=(1,0,0)$:
+
+$$
+1(x-1)+1(y-0)+1(z-0)=0.
+$$
+
+Therefore,
 
 $$
 x+y+z=1.
 $$
 
-The points all satisfy the equation: for $A$, $1+0+0=1$; for $B$, $0+1+0=1$; and for $C$, $0+0+1=1$.
+### 4. Check all three points
+
+- $A$: $1+0+0=1$
+- $B$: $0+1+0=1$
+- $C$: $0+0+1=1$
+
+Thus all three given points lie on the plane.

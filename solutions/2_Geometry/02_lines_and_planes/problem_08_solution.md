@@ -10,18 +10,52 @@ with the plane $x+y+z=4$. Check the result by substituting it into both descript
 
 ## Solution
 
-The parametric coordinates are $x=1+t,\ y=2t,\ z=2-t$. Substitute into the plane:
+### 1. Separate the line into coordinate equations
+
+The line is
+
+$$
+(x,y,z)=(1,0,2)+t(1,2,-1).
+$$
+
+Thus
+
+$$
+x=1+t,\qquad y=2t,\qquad z=2-t.
+$$
+
+### 2. Substitute the coordinates into the plane
+
+For a point to be on the plane $x+y+z=4$, its coordinates must satisfy the plane equation:
 
 $$
 (1+t)+2t+(2-t)=4
-\quad\Longrightarrow\quad 3+2t=4
-\quad\Longrightarrow\quad t=\frac12.
+\implies 3+2t=4
+\implies t=\frac12.
 $$
 
-The intersection point is
+### 3. Find the corresponding point
+
+Substitute $t=\frac12$ into the line:
+
+$$
+\begin{aligned}
+x&=1+\frac12=\frac32,\\
+y&=2\left(\frac12\right)=1,\\
+z&=2-\frac12=\frac32.
+\end{aligned}
+$$
+
+Therefore the intersection point is
 
 $$
 \left(\frac32,1,\frac32\right).
 $$
 
-It is obtained from the line at $t=1/2$, and its coordinates sum to $3/2+1+3/2=4$, so it also lies on the plane.
+### 4. Verify the answer
+
+- On the line: obtained by taking $t=\frac12$.
+- On the plane:
+  $$
+  \frac32+1+\frac32=4.
+  $$

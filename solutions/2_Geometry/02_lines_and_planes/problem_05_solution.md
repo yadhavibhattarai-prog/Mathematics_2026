@@ -14,11 +14,44 @@ If they intersect, give the intersection point. If not, determine whether they a
 
 ## Solution
 
-The direction vectors $(1,2,1)$ and $(0,1,-1)$ are not scalar multiples, so the lines are not parallel. For an intersection, equate coordinates:
+### 1. Check whether the lines are parallel
+
+The direction vectors are
 
 $$
-1+t=2\implies t=1,\qquad
-t=1-s\implies s=0.
+v_1=(1,2,1),\qquad v_2=(0,1,-1).
 $$
 
-But the $y$-coordinates would require $1+2(1)=0+0$, or $3=0$, which is impossible. The lines do not intersect and are not parallel; therefore they are skew.
+Two vectors are parallel if one is a scalar multiple of the other. Since $(1,2,1)$ is not a scalar multiple of $(0,1,-1)$, the lines are not parallel.
+
+### 2. Test for an intersection
+
+Write both parametrizations and equate corresponding coordinates:
+
+$$
+1+t=2,\qquad 1+2t=s,\qquad t=1-s.
+$$
+
+From the first equation,
+
+$$
+t=1.
+$$
+
+The third equation then gives
+
+$$
+1=1-s\implies s=0.
+$$
+
+However, the $y$-coordinates at these parameter values do not agree:
+
+$$
+1+2(1)=3,\qquad 0+(0)(1)=0.
+$$
+
+This contradiction means no point belongs to both lines.
+
+### 3. Classify the lines
+
+The lines are neither parallel nor intersecting. In three dimensions, such lines are called **skew**.

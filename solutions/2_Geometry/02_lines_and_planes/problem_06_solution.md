@@ -10,10 +10,32 @@ First use the normal vectors to decide whether the planes are parallel. If not, 
 
 ## Solution
 
-The normal vectors are $n_1=(1,1,1)$ and $n_2=(1,-1,0)$. They are not scalar multiples, so the planes are not parallel. Their dot product is
+### 1. Read the normal vectors
+
+The coefficients of $x,y,z$ in each plane equation give a normal vector:
 
 $$
-n_1\cdot n_2=1-1+0=0,
+n_1=(1,1,1),\qquad n_2=(1,-1,0).
 $$
 
-so the normals are perpendicular. The angle between the planes (taken as the acute or right angle between their normal directions) is therefore $90^\circ=\pi/2$. Normals determine the orientations of planes, and the angle between planes is the angle between their normals.
+A normal vector is perpendicular to its plane.
+
+### 2. Check whether the planes are parallel
+
+If the normals are scalar multiples, the planes are parallel. Here, $(1,1,1)$ is not a scalar multiple of $(1,-1,0)$, so the planes are not parallel.
+
+### 3. Compute the angle from the normals
+
+The angle between two planes equals the angle between their normal vectors. First find the dot product:
+
+$$
+n_1\cdot n_2=1(1)+1(-1)+1(0)=0.
+$$
+
+Because the dot product is zero, the normals are perpendicular. Therefore the planes are perpendicular:
+
+$$
+\theta=90^\circ=\frac{\pi}{2}.
+$$
+
+Normal vectors are sufficient because they describe the orientation of each plane.
